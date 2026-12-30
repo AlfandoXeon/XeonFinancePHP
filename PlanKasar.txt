@@ -1,0 +1,14 @@
+Nama apliaksi: XeonFinancePHP
+Bahasa: PHP ( MVC & OOP ) Serta JS dan CSS untuk UI dan client nya
+
+
+jadi saya ingin membuat sebuah apliaksi Xeon Finance PHP yang dapatn digunakan untuk mencatat pemasukan dan pengeluaran serta mencatat semua yang berkaitan dengan keuangan milik masing masing individu!
+setiap orang berhak mengatur keuangan mereka
+mulai dari menyatukan semua rekneing bank, sampai belanja harian dapat di catat disini
+
+Untuk UI buat yang sangat bagus dan elegan ( tapi jangan AI slop )
+mungkin refrensi seprti aplikasi milik Neo bank ( berwarna kuning )
+
+buat design yang reskonsive
+
+perhatikan tipografi dan lain sebagainya!

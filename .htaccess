@@ -1,0 +1,25 @@
+Options -Indexes
+
+<FilesMatch "(^\.env|\.sql$|\.md$|\.txt$|^composer\.(json|lock)$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct web access to private directories and sensitive files
+    RewriteRule ^(app|config|database|docs|tests)(/|$) - [F,L,NC]
+    RewriteRule ^(\.env|\.git|PlanKasar\.txt|DESIGN\.md) - [F,L,NC]
+
+    # Route everything cleanly into public/ without double-prefixing
+    RewriteCond %{REQUEST_URI} !^/public/ [NC]
+    RewriteRule ^$ public/ [L]
+    RewriteCond %{REQUEST_URI} !^/public/ [NC]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
